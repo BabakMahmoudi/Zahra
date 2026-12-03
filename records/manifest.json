@@ -1112,7 +1112,8 @@
           "field": "chlordiazepoxide timing",
           "clarification": "Every noon, one tablet; previous bedtime timing superseded. PRN condition remains unconfirmed separately."
         }
-      ]
+      ],
+      "reverse_document": "DOC-0046"
     },
     {
       "id": "DOC-0045",
@@ -1132,6 +1133,30 @@
       "sha256": "84241cd566208ae6eb60a624f9e34b39e0e739cef6f974b2bc3f9043fe72ce19",
       "images": 1,
       "review": "Noon, one tablet confirmed by family; previous printed bedtime text preserved as superseded timing; PRN condition not independently clarified; losartan handwriting remains unresolved; not new medication administration"
+    },
+    {
+      "id": "DOC-0046",
+      "path": "records/prescriptions/DOC-0046-discharge-instructions-reverse.jpg",
+      "notes_path": "records/prescriptions/DOC-0046-discharge-instructions-reverse.md",
+      "original_filename": "image-1796305434199.jpg",
+      "source": "Family-uploaded photograph explicitly identified as reverse of preceding discharge sheet",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "related_document": "DOC-0044",
+      "same_sheet_side": "reverse",
+      "related_visit": "VISIT-0005",
+      "related_event": "EVT-0008",
+      "admission_date_original": "1405/08/28",
+      "admission_date_gregorian": "2026-11-19",
+      "document_date_original": null,
+      "discharge_date_from_document": null,
+      "follow_up_wording": "چند روز آینده",
+      "confirmed_appointment": null,
+      "bytes": 90320,
+      "sha256": "c78620d5a0bca219e834639aa20c73738d35a4d7617a3c587f761eb0dc360839",
+      "images": 1,
+      "pages_depicted": 1,
+      "review": "Reverse of DOC-0044; warning symptoms are instructions, not observed symptoms; relative follow-up not converted to booked appointment; uncertain contact digits not guessed"
     }
   ]
 }
