@@ -61,6 +61,34 @@
           "description": "Lossless PDF stream compression; all four page renders verified identical"
         }
       ]
+    },
+    {
+      "id": "DOC-0005",
+      "path": "records/medical/DOC-0005-original.pdf.gz",
+      "original_filename": "گزارش سونوگرافی.pdf",
+      "source_library_file_id": "libfile_4c29dbc823fc8191957a02206d159c88",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "source": "User attachment; latest ultrasound per family",
+      "pages": 4,
+      "admission_date_original": "1405/09/10",
+      "admission_date_gregorian": "2026-12-01",
+      "examination_date": null,
+      "report_date": null,
+      "notes_path": "records/medical/DOC-0005-ultrasound-notes.md",
+      "original_bytes": 24950639,
+      "original_sha256": "2f3ec5dcea3220ced06e85907a53418020454da93d2c0d51d6647cefc68ef2b0",
+      "bytes": 994775,
+      "sha256": "4532318a38adeba679f6440e3a67036d7f72c33f3ecfbfadea56e2e1036edfa3",
+      "storage_encoding": "gzip; decompression recovers exact original PDF bytes",
+      "derivatives": [
+        {
+          "path": "records/medical/DOC-0005-ultrasound-admission-1405-09-10.pdf",
+          "bytes": 1029390,
+          "sha256": "292944fb840296d4f0fce0997282db59d5c37fbe19136dbbf0014ee1c417521d",
+          "description": "Lossless PDF stream compression; all four page renders verified identical"
+        }
+      ]
     }
   ]
 }
