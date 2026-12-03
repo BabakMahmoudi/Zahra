@@ -1054,9 +1054,8 @@
       "source": "User-uploaded pharmacy invoice photograph; family explicitly assigns it to first chemotherapy course",
       "imported_on": "2026-12-03",
       "received_in_this_session_on": "2026-12-03",
-      "document_date_original": null,
-      "document_date_gregorian": null,
-      "tentative_date_reading": "1405/08/04; blurred header, unconfirmed",
+      "document_date_original": "1405/08/04",
+      "document_date_gregorian": "2026-10-26",
       "administration_date": null,
       "kind": "financial_pharmacy_invoice",
       "currency": "IRR",
@@ -1068,7 +1067,20 @@
       "sha256": "c560b36b5d4de208ae835e35a9eac056b6f4aa3f4a0934e4b3709e9018445a61",
       "images": 1,
       "pages_depicted": 1,
-      "review": "Visual transcription; blurred header and ambiguous brands not guessed; arithmetic verified; billing is not administration evidence"
+      "review": "Visual transcription; blurred header and ambiguous brands not guessed; arithmetic verified; billing is not administration evidence",
+      "document_date_source": "Family confirmation in chat on 2026-12-03: تاریخ آن چهارم آبان ۱۴۰۵ است",
+      "date_confirmation_status": "Confirmed by family; image header remains blurred",
+      "initial_date_reading": "1405/08/04; blurred header, unconfirmed",
+      "corrections": [
+        {
+          "recorded_on": "2026-12-03",
+          "field": "document_date",
+          "previous": "Unconfirmed due to blurred header",
+          "new": "1405/08/04 = 2026-10-26",
+          "source": "Direct family statement in conversation",
+          "scope": "Invoice date only; administration date remains unconfirmed"
+        }
+      ]
     }
   ]
 }

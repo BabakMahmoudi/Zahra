@@ -85,6 +85,6 @@
 
 ## DOC-0043 — صورتحساب داروخانهٔ دور اول شیمی‌درمانی
 
-[تصویر اصلی](../finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.jpg)؛ [رونویسی، مبالغ و تطبیق نسخه](../finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.md). دریافت ۳ دسامبر ۲۰۲۶؛ انتساب به دور اول طبق گفتهٔ مستقیم بابک؛ VISIT-0003 / EVT-0006. تاریخ سربرگ تار و قطعی‌نشده است. ۱۰ ردیف شامل دارو و لوازم؛ مبلغ کل پایین رسید ۲۹٬۲۹۶٬۵۴۹ ریال، بدون تأیید تسویه. PACLITAXEL 300 mg و PEGFILGRASTIM 6 mg/0.6 ml در متن رسید آمده‌اند. موجودبودن صورتحساب اثبات مصرف/تزریق نیست. اصل در پوشهٔ مالی و مشخصات در manifest ثبت شد.
+[تصویر اصلی](../finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.jpg)؛ [رونویسی، مبالغ و تطبیق نسخه](../finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.md). دریافت ۳ دسامبر ۲۰۲۶؛ انتساب به دور اول طبق گفتهٔ مستقیم بابک؛ VISIT-0003 / EVT-0006. تاریخ صورتحساب ۴ آبان ۱۴۰۵ / ۲۶ اکتبر ۲۰۲۶ با پیام تکمیلی بابک در ۳ دسامبر تأیید شد؛ تاریخ تزریق از آن نتیجه‌گیری نشد. ۱۰ ردیف شامل دارو و لوازم؛ مبلغ کل پایین رسید ۲۹٬۲۹۶٬۵۴۹ ریال، بدون تأیید تسویه. PACLITAXEL 300 mg و PEGFILGRASTIM 6 mg/0.6 ml در متن رسید آمده‌اند. موجودبودن صورتحساب اثبات مصرف/تزریق نیست. اصل در پوشهٔ مالی و مشخصات در manifest ثبت شد.
 
 </div>
