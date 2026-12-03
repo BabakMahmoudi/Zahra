@@ -1157,6 +1157,30 @@
       "images": 1,
       "pages_depicted": 1,
       "review": "Reverse of DOC-0044; warning symptoms are instructions, not observed symptoms; relative follow-up not converted to booked appointment; uncertain contact digits not guessed"
+    },
+    {
+      "id": "DOC-0047",
+      "path": "records/medical/DOC-0047-latest-admission-file-summary-undated.jpg",
+      "notes_path": "records/medical/DOC-0047-latest-admission-file-summary-undated.md",
+      "original_filename": "image-1796305613903.jpg",
+      "source": "Family-uploaded photograph headed FILE SUMMARY SHEET, Nikan Gharb, signed by attending physician",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "admission_date_original": "1405/08/28",
+      "admission_date_gregorian": "2026-11-19",
+      "admission_time_printed": "16:01",
+      "time_zone_from_document": null,
+      "discharge_date_from_document": null,
+      "document_date_original": null,
+      "document_date_gregorian": null,
+      "related_visit": "VISIT-0005",
+      "related_event": "EVT-0008",
+      "bytes": 92538,
+      "sha256": "d0d3c53428a8b574c26133acff3e8d23bca1ebd848a4285f33da74782442dad1",
+      "images": 1,
+      "pages_depicted": 1,
+      "status": "Official summary received; handwritten content partially unreadable",
+      "review": "DVT legible; possible PTE requires confirmation; other handwritten diagnoses not guessed. Discharge date blank. Apixaban handwriting cross-referenced to clear medication sheet, not new administration."
     }
   ]
 }
