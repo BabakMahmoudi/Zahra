@@ -1,0 +1,38 @@
+{
+  "note": "Import/receipt dates are not clinical dates. Original bytes preserved.",
+  "documents": [
+    {
+      "id": "DOC-0001",
+      "path": "records/medical/DOC-0001-medication-history-2026-10-20.md",
+      "original_filename": "داروهای-زهرا-تا-۲۰-اکتبر-۲۰۲۶.md",
+      "source_library_file_id": "libfile_5dedc804137081919a10432a3e92577a",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "source": "Project source attachment",
+      "bytes": 5440,
+      "sha256": "37f0f11e3ea137af68cd175a02fcbab890a445614f8e4cb03a1979f0376b2c02"
+    },
+    {
+      "id": "DOC-0002",
+      "path": "records/medical/DOC-0002-ultrasound-collection-to-2026-10-20.pdf",
+      "original_filename": "سونوگرافی‌های-زهرا-تا-۲۰-اکتبر-۲۰۲۶.pdf",
+      "source_library_file_id": "libfile_e2b1776fb8f88191984fae2b7f47f64a",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "source": "Project source attachment",
+      "bytes": 1657568,
+      "sha256": "06df349caf54096812eda22f7d4f52f81f744372666f83e6b9f8f75fde9582d9"
+    },
+    {
+      "id": "DOC-0003",
+      "path": "records/reference/DOC-0003-helixor-brochure.pdf",
+      "original_filename": "helixor.pdf",
+      "source_library_file_id": "libfile_3ad572212da8819189b0d5f6bfdf1207",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "source": "Project source attachment",
+      "bytes": 5735945,
+      "sha256": "5929e334a111e3574f9cd288ecdc814eb1570b2a7bb5a4dbe81310ec28eedb38"
+    }
+  ]
+}
