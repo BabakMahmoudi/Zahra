@@ -1026,6 +1026,25 @@
           "description": "Lossless PDF stream compression; each page render verified identical"
         }
       ]
+    },
+    {
+      "id": "DOC-0042",
+      "path": "records/prescriptions/DOC-0042-tavakoli-prescription-1405-08-04.jpg",
+      "notes_path": "records/prescriptions/DOC-0042-tavakoli-prescription-1405-08-04.md",
+      "original_filename": "image-1796304289900.jpg",
+      "source": "User-uploaded photograph; family identified as Dr Tavakoli prescription",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "prescription_date_original": "1405/08/04",
+      "prescription_date_gregorian": "2026-10-26",
+      "administration_date": null,
+      "report_date": null,
+      "images": 1,
+      "pages_depicted": 1,
+      "bytes": 99570,
+      "sha256": "190ec5c7a5302cc9a2f8d11f844c14510ded09c8497df26ff1bc30083e32519b",
+      "status": "Prescribed historically; actual administration and current use unconfirmed",
+      "review": "Image visually read; handwritten notes and unclear saline route not guessed; printed generic daily instructions not converted to treatment schedule"
     }
   ]
 }
