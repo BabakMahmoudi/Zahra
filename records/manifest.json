@@ -1181,6 +1181,34 @@
       "pages_depicted": 1,
       "status": "Official summary received; handwritten content partially unreadable",
       "review": "DVT legible; possible PTE requires confirmation; other handwritten diagnoses not guessed. Discharge date blank. Apixaban handwriting cross-referenced to clear medication sheet, not new administration."
+    },
+    {
+      "id": "DOC-0048",
+      "path": "records/medical/DOC-0048-color-doppler-echocardiography-undated-01.jpg",
+      "notes_path": "records/medical/DOC-0048-color-doppler-echocardiography-undated.md",
+      "original_filename": "image-1796305914175.jpg",
+      "source": "Family-uploaded pair of photographs of Color Doppler Echocardiography Report; family says undated",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "examination_date": null,
+      "report_date": null,
+      "admission_date_transcription": null,
+      "admission_identifier": "B1091497",
+      "related_visit": "VISIT-0005",
+      "kind": "echocardiography",
+      "bytes": 49540,
+      "sha256": "7acf4519dfddea274260c8917890f81f157d98eda82921d98d648ffe4f9dcce2",
+      "additional_originals": [
+        {
+          "path": "records/medical/DOC-0048-color-doppler-echocardiography-undated-02.jpg",
+          "original_filename": "image-1796305930629.jpg",
+          "bytes": 53352,
+          "sha256": "700ca8c61bb3f0c1a2a244737890c1f841615b53d2abe9f66344125c5a26ec97"
+        }
+      ],
+      "images": 2,
+      "completeness": "Lower portions cropped; completeness not established",
+      "review": "Cardiac echo, distinct from leg Dopplers. Tentative EF around 55 percent; full conclusion unreadable/cropped. Printed normal ranges not recorded as patient measurements. Exam date unknown."
     }
   ]
 }
