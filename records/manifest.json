@@ -1217,6 +1217,28 @@
       "images": 3,
       "completeness": "Closer lower-page photo received; bottom page edge visible, right-hand text partially clipped and handwriting partly unclear",
       "review": "Additional conclusion view confirms visual reading EF 55%. Full handwritten conclusion and exact exam date remain unconfirmed; previous images retained."
+    },
+    {
+      "id": "DOC-0049",
+      "path": "records/prescriptions/DOC-0049-handwritten-prescription-undated.jpg",
+      "notes_path": "records/prescriptions/DOC-0049-handwritten-prescription-undated.md",
+      "original_filename": "image-1796306355228.jpg",
+      "source": "Family-uploaded image explicitly identified as a prescription; Nikan Gharb stationery",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "prescription_date_original": null,
+      "prescription_date_gregorian": null,
+      "administration_date": null,
+      "related_documents": [
+        "DOC-0044",
+        "DOC-0045"
+      ],
+      "bytes": 44326,
+      "sha256": "d6eba364469a7ed0772e826d4da0feaa1cabed75edeed1844af647e2334679e9",
+      "images": 1,
+      "pages_depicted": 1,
+      "status": "Prescription only; actual use unconfirmed",
+      "review": "Apixaban 5mg every 12h legible; pantoprazole 40mg and lorazepam names legible. Third drug name and lorazepam strength unreadable. Quantities not converted to treatment duration. Prescriber/date not guessed."
     }
   ]
 }
