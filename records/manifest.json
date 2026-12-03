@@ -1103,7 +1103,35 @@
       "images": 1,
       "pages_depicted": 1,
       "status": "Discharge prescription documented; actual use and later changes unconfirmed",
-      "review": "Four printed medication rows transcribed; handwritten change to chlordiazepoxide timing unresolved; possible handwritten losartan dose requires confirmation; no administration inferred"
+      "review": "Four printed medication rows transcribed; handwritten change to chlordiazepoxide timing unresolved; possible handwritten losartan dose requires confirmation; no administration inferred",
+      "clarifications": [
+        {
+          "recorded_on": "2026-12-03",
+          "source_document": "DOC-0045",
+          "source": "Direct family statement with closer photo",
+          "field": "chlordiazepoxide timing",
+          "clarification": "Every noon, one tablet; previous bedtime timing superseded. PRN condition remains unconfirmed separately."
+        }
+      ]
+    },
+    {
+      "id": "DOC-0045",
+      "path": "records/prescriptions/DOC-0045-discharge-timing-clarification.jpg",
+      "notes_path": "records/prescriptions/DOC-0045-discharge-timing-clarification.md",
+      "original_filename": "image-1796305321926.jpg",
+      "source": "Family-uploaded closer photograph with explicit clarification: نوشته هر ظهر یک عدد",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "related_document": "DOC-0044",
+      "related_medication": "MED-0015",
+      "related_visit": "VISIT-0005",
+      "kind": "supplemental_discharge_photo",
+      "document_date_original": null,
+      "administration_date": null,
+      "bytes": 71696,
+      "sha256": "84241cd566208ae6eb60a624f9e34b39e0e739cef6f974b2bc3f9043fe72ce19",
+      "images": 1,
+      "review": "Noon, one tablet confirmed by family; previous printed bedtime text preserved as superseded timing; PRN condition not independently clarified; losartan handwriting remains unresolved; not new medication administration"
     }
   ]
 }
