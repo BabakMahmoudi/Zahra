@@ -33,6 +33,34 @@
       "source": "Project source attachment",
       "bytes": 5735945,
       "sha256": "5929e334a111e3574f9cd288ecdc814eb1570b2a7bb5a4dbe81310ec28eedb38"
+    },
+    {
+      "id": "DOC-0004",
+      "path": "records/medical/DOC-0004-original.pdf.gz",
+      "original_filename": "سی تی اسکن.pdf",
+      "source_library_file_id": "libfile_951fe9c07ba88191a0a280b89607f9ca",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "source": "User attachment; latest Nikan imaging per family, actual modality CT",
+      "pages": 4,
+      "admission_date_original": "1405/08/28",
+      "admission_date_gregorian": "2026-11-19",
+      "examination_date": null,
+      "report_date": null,
+      "notes_path": "records/medical/DOC-0004-abdominopelvic-ct-notes.md",
+      "original_bytes": 26435760,
+      "original_sha256": "42fab1f0b5ffba48e5dcd930dc69b36df470b6e4f253e76e1918f321dce00ee8",
+      "bytes": 1002859,
+      "sha256": "2a6b00eee3f660ef5b54449087303912de42003ae41f7ff7012154d2be63af89",
+      "storage_encoding": "gzip; decompression recovers exact original PDF bytes",
+      "derivatives": [
+        {
+          "path": "records/medical/DOC-0004-abdominopelvic-ct-admission-1405-08-28.pdf",
+          "bytes": 1042812,
+          "sha256": "7d20006298fbfea6bb44ba00d8e651019ec80a66730442d04d7eb5835cf7835b",
+          "description": "Lossless PDF stream compression; all four page renders verified identical"
+        }
+      ]
     }
   ]
 }
