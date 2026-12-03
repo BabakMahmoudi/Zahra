@@ -1045,6 +1045,30 @@
       "sha256": "190ec5c7a5302cc9a2f8d11f844c14510ded09c8497df26ff1bc30083e32519b",
       "status": "Prescribed historically; actual administration and current use unconfirmed",
       "review": "Image visually read; handwritten notes and unclear saline route not guessed; printed generic daily instructions not converted to treatment schedule"
+    },
+    {
+      "id": "DOC-0043",
+      "path": "finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.jpg",
+      "notes_path": "finance/documents/DOC-0043-first-chemotherapy-pharmacy-invoice-undated.md",
+      "original_filename": "image-1796304753031.jpg",
+      "source": "User-uploaded pharmacy invoice photograph; family explicitly assigns it to first chemotherapy course",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "document_date_original": null,
+      "document_date_gregorian": null,
+      "tentative_date_reading": "1405/08/04; blurred header, unconfirmed",
+      "administration_date": null,
+      "kind": "financial_pharmacy_invoice",
+      "currency": "IRR",
+      "amount_printed_total": 29296549,
+      "payment_confirmed": false,
+      "related_visit": "VISIT-0003",
+      "related_event": "EVT-0006",
+      "bytes": 122712,
+      "sha256": "c560b36b5d4de208ae835e35a9eac056b6f4aa3f4a0934e4b3709e9018445a61",
+      "images": 1,
+      "pages_depicted": 1,
+      "review": "Visual transcription; blurred header and ambiguous brands not guessed; arithmetic verified; billing is not administration evidence"
     }
   ]
 }
