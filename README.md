@@ -15,9 +15,12 @@
 | راهنمای همهٔ ایجنت‌ها | [AGENTS.md](AGENTS.md) |
 | خلاصهٔ وضعیت با تاریخ آخرین تأیید | [care/overview.md](care/overview.md) |
 | کارهای باز و موعدها | [care/tasks.md](care/tasks.md) |
-| رویدادهای درمان و مراقبت | [care/events.md](care/events.md) |
+| مصرف واقعی دارو با ساعت و مقدار | [care/medication-log.md](care/medication-log.md) |
+| مراجعات و اقدامات انجام‌شده | [care/visits.md](care/visits.md) |
+| رویدادهای اصلی و ارتباط دفترها | [care/events.md](care/events.md) |
 | دما، فشار و سایر مشاهدات | [care/observations.md](care/observations.md) |
-| وضعیت داروها و سابقهٔ تغییرات | [care/medications.md](care/medications.md) |
+| فرم کوتاه ارسال علائم در گفتگو | [templates/home-check-in.md](templates/home-check-in.md) |
+| برنامهٔ دارویی و سابقهٔ نسخه | [care/medications.md](care/medications.md) |
 | فهرست دقیق همهٔ مدارک | [records/index.md](records/index.md) |
 | فهرست مدارک و پیگیری‌های مالی | [finance/index.md](finance/index.md) |
 | روش ورود مدرک و ثبت تاریخ | [records/README.md](records/README.md) |
@@ -33,6 +36,12 @@
 | `records/inbox/` | مدارکی که دسته‌بندی یا بررسی تاریخ آنها کامل نشده است |
 | `finance/documents/` | فاکتور، رسید، پرداخت و مدارک بیمه |
 | `templates/` | الگوی ورود مدرک و رویداد برای استفاده‌های بعدی |
+
+## شیوهٔ استفادهٔ روزمره
+
+کافی است در گفتگو بگویید چه دارویی مصرف شد، کجا مراجعه کردید یا چه عدد و علامتی دیده‌اید. نیازی به کارکردن مستقیم با فایل‌ها نیست؛ ایجنت مسئول ثبت، ارجاع و بازیابی آنهاست. سه دفتر مصرف، مراجعه و علائم برای پاسخ دقیق‌تر جدا هستند و هر واقعه فقط یک ثبت اصلی دارد.
+
+[فرم کوتاه خانه](templates/home-check-in.md) برای گزارش‌های منظم، مثلاً با فاصلهٔ شش ساعت، آماده است. ردیف‌های اختیاری نیاز به تکمیل اجباری ندارند. این فاصله خواستهٔ کاربر برای نظم ثبت است؛ زمان‌بندی پزشکی، پایش شبانه و یادآور خودکار هنوز تعیین یا فعال نشده‌اند.
 
 ## اصول ثبت
 
