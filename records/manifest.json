@@ -1081,6 +1081,29 @@
           "scope": "Invoice date only; administration date remains unconfirmed"
         }
       ]
+    },
+    {
+      "id": "DOC-0044",
+      "path": "records/prescriptions/DOC-0044-latest-discharge-medication-instructions-undated.jpg",
+      "notes_path": "records/prescriptions/DOC-0044-latest-discharge-medication-instructions-undated.md",
+      "original_filename": "image-1796305111748.jpg",
+      "source": "Family-uploaded photograph of Nikan Gharb discharge self-care and medication reconciliation sheet; family identifies as latest discharge instructions",
+      "imported_on": "2026-12-03",
+      "received_in_this_session_on": "2026-12-03",
+      "admission_date_original": "1405/08/28",
+      "admission_date_gregorian": "2026-11-19",
+      "document_date_original": null,
+      "document_date_gregorian": null,
+      "discharge_date_from_document": null,
+      "family_reported_return_home": "2026-12-02",
+      "related_visit": "VISIT-0005",
+      "related_event": "EVT-0008",
+      "bytes": 65482,
+      "sha256": "3caf5ca667c31d488bedd873a6b0c218b4f04194c9ef3b654fb34565597a56bc",
+      "images": 1,
+      "pages_depicted": 1,
+      "status": "Discharge prescription documented; actual use and later changes unconfirmed",
+      "review": "Four printed medication rows transcribed; handwritten change to chlordiazepoxide timing unresolved; possible handwritten losartan dose requires confirmation; no administration inferred"
     }
   ]
 }
