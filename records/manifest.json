@@ -98,7 +98,17 @@
       "service_date_gregorian": "2026-12-01",
       "service_time": "19:03",
       "time_zone": "Asia/Tehran",
-      "service_date_source": "Nikan365 inpatient imaging list inspected 2026-12-03"
+      "service_date_source": "Nikan365 inpatient imaging list inspected 2026-12-03",
+      "live_text_clarifications": [
+        {
+          "checked_on": "2026-12-04",
+          "source": "Authenticated live Nikan365 report",
+          "left_kidney": "121*56 mm",
+          "spleen_span": "110mm",
+          "original_transcription_preserved": true,
+          "evidence_path": "records/verification/nikan365-recheck-2026-12-04.json"
+        }
+      ]
     },
     {
       "id": "DOC-0006",
@@ -746,7 +756,17 @@
       "kind": "pathology",
       "path": "records/medical/DOC-0032-pathology-1405-07-16.pdf",
       "bytes": 115042,
-      "sha256": "53e753c1a1db2cbeee63f7f851f1bfa02422bca9df6f0bc508655fef3b61a2f8"
+      "sha256": "53e753c1a1db2cbeee63f7f851f1bfa02422bca9df6f0bc508655fef3b61a2f8",
+      "retrieval_verifications": [
+        {
+          "checked_on": "2026-12-04",
+          "new_download_sha256": "d13d9ac7e79740ee789a6ac3ee86c3848a2b943859a230053116dec7e92dec43",
+          "archived_file_preserved": true,
+          "text_equal": true,
+          "page_render_equal": true,
+          "evidence_path": "records/verification/nikan365-recheck-2026-12-04.json"
+        }
+      ]
     },
     {
       "id": "DOC-0033",
@@ -770,7 +790,17 @@
       "kind": "pathology",
       "path": "records/medical/DOC-0033-pathology-1405-08-03.pdf",
       "bytes": 27434,
-      "sha256": "13311cd3a48cf9fa4f0c3d26bb22d83816f8ca1702385ee25e309c0339d9e06b"
+      "sha256": "13311cd3a48cf9fa4f0c3d26bb22d83816f8ca1702385ee25e309c0339d9e06b",
+      "retrieval_verifications": [
+        {
+          "checked_on": "2026-12-04",
+          "new_download_sha256": "8e3478ad0eb9ff9c9253ca6a2501fc006b31d199f965fb1c8999f4ab3a89f2f0",
+          "archived_file_preserved": true,
+          "text_equal": true,
+          "page_render_equal": true,
+          "evidence_path": "records/verification/nikan365-recheck-2026-12-04.json"
+        }
+      ]
     },
     {
       "id": "DOC-0034",
@@ -794,7 +824,17 @@
       "kind": "pathology",
       "path": "records/medical/DOC-0034-pathology-1405-07-12.pdf",
       "bytes": 294432,
-      "sha256": "e59a12048012c6dc2d78ae8254a9bbe19c8405f7056928687e4c873767cc57cf"
+      "sha256": "e59a12048012c6dc2d78ae8254a9bbe19c8405f7056928687e4c873767cc57cf",
+      "retrieval_verifications": [
+        {
+          "checked_on": "2026-12-04",
+          "new_download_sha256": "c0c1de8514f9181d06dd94b1d1b430093fd132df861f37aac0bfa8a0a450b0eb",
+          "archived_file_preserved": true,
+          "text_equal": true,
+          "page_render_equal": true,
+          "evidence_path": "records/verification/nikan365-recheck-2026-12-04.json"
+        }
+      ]
     },
     {
       "id": "DOC-0035",
@@ -1372,6 +1412,15 @@
         }
       ],
       "review": "Seven current medicines confirmed by family. Dose timings distinguished from discharge prescription. Losartan identity confirmed; actual dosage of losartan/lactulose/megestrol and megestrol concentration unconfirmed. No individual dose events inferred."
+    }
+  ],
+  "verifications": [
+    {
+      "checked_on": "2026-12-04",
+      "report_path": "records/verification/nikan365-recheck-2026-12-04.md",
+      "evidence_path": "records/verification/nikan365-recheck-2026-12-04.json",
+      "scope": "Full visible inventory; selected report content; three pathology PDF text/render comparisons",
+      "new_clinical_documents_imported": 0
     }
   ]
 }

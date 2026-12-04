@@ -1,0 +1,196 @@
+{
+  "checked_on": "2026-12-04",
+  "checked_on_jalali": "1405/09/13",
+  "portal": "https://pa.nikan365.ir/patient-history",
+  "authentication": "Signed in successfully with user-provided credentials via secure browser authentication; no credentials recorded",
+  "scope": {
+    "inventory": "All visible laboratory/pathology/imaging list entries compared to repository index/manifest",
+    "content": "Five selected laboratory result pages; archived key results compared; CT abdomen/pelvis and ultrasound 10 Azar read again; three pathology attachments downloaded and compared",
+    "not_claimed": "Not a field-by-field revalidation of all 26 laboratory reports or all nine imaging reports; not a download of raw imaging/DICOM or full inpatient chart"
+  },
+  "laboratory": {
+    "count": 26,
+    "ordered_dates": [
+      "1405/09/11",
+      "1405/09/10",
+      "1405/09/09",
+      "1405/09/08",
+      "1405/09/07",
+      "1405/09/07",
+      "1405/09/06",
+      "1405/09/05",
+      "1405/09/04",
+      "1405/09/03",
+      "1405/09/02",
+      "1405/09/01",
+      "1405/08/30",
+      "1405/08/29",
+      "1405/08/28",
+      "1405/08/28",
+      "1405/08/28",
+      "1405/07/30",
+      "1405/07/30",
+      "1405/07/29",
+      "1405/07/27",
+      "1405/07/27",
+      "1405/07/12",
+      "1405/07/12",
+      "1405/07/12",
+      "1405/07/12"
+    ],
+    "ordered_dates_match_manifest": true,
+    "outpatient_list_empty": true,
+    "incomplete_status_date": "1405/09/10",
+    "sample_docs": [
+      "DOC-0006",
+      "DOC-0007",
+      "DOC-0008",
+      "DOC-0009",
+      "DOC-0010"
+    ],
+    "checked_key_values": {
+      "DOC-0006": {
+        "N_gene": "Positive CT14",
+        "RDR": "Positive CT12",
+        "Influenza_AB": "Negative"
+      },
+      "DOC-0007": {
+        "Creat": 0.68,
+        "Urea": 17,
+        "CRP": 179.9,
+        "WBC": 25.2,
+        "Hb": 8.8,
+        "PLT": 245
+      },
+      "DOC-0008": {
+        "Creat": 0.6,
+        "LDH": 827,
+        "CRP": 36.9,
+        "WBC": 25,
+        "Hb": 8.8,
+        "PLT": 210
+      },
+      "DOC-0009": {
+        "Creat": 0.63,
+        "CRP": 8.2,
+        "WBC": 25,
+        "Hb": 9.2,
+        "PLT": 201
+      },
+      "DOC-0010": {
+        "Urine_Culture": "No Growth after 48 hrs.",
+        "Specific_Gravity": "1.015",
+        "Glucose": "(++) Positive"
+      }
+    },
+    "comparison": "Selected key values agree; source PDF can contain rows absent from a captured live snapshot, so no complete live-table equality assertion"
+  },
+  "pathology": {
+    "count": 3,
+    "one_outpatient_two_inpatient": true,
+    "comparisons": [
+      {
+        "id": "DOC-0032",
+        "archived_sha256": "53e753c1a1db2cbeee63f7f851f1bfa02422bca9df6f0bc508655fef3b61a2f8",
+        "new_download_sha256": "d13d9ac7e79740ee789a6ac3ee86c3848a2b943859a230053116dec7e92dec43",
+        "bytes": 115042,
+        "text_equal": true,
+        "page_render_equal": true,
+        "pages": 1,
+        "comparison": "PyMuPDF text and SHA-256 of each 72dpi RGB page rendering compared; raw PDF hashes differ; generated creationDate differs"
+      },
+      {
+        "id": "DOC-0033",
+        "archived_sha256": "13311cd3a48cf9fa4f0c3d26bb22d83816f8ca1702385ee25e309c0339d9e06b",
+        "new_download_sha256": "8e3478ad0eb9ff9c9253ca6a2501fc006b31d199f965fb1c8999f4ab3a89f2f0",
+        "bytes": 27434,
+        "text_equal": true,
+        "page_render_equal": true,
+        "pages": 1,
+        "comparison": "PyMuPDF text and SHA-256 of each 72dpi RGB page rendering compared; raw PDF hashes differ; generated creationDate differs"
+      },
+      {
+        "id": "DOC-0034",
+        "archived_sha256": "e59a12048012c6dc2d78ae8254a9bbe19c8405f7056928687e4c873767cc57cf",
+        "new_download_sha256": "c0c1de8514f9181d06dd94b1d1b430093fd132df861f37aac0bfa8a0a450b0eb",
+        "bytes": 294432,
+        "text_equal": true,
+        "page_render_equal": true,
+        "pages": 2,
+        "comparison": "PyMuPDF text and SHA-256 of each 72dpi RGB page rendering compared; raw PDF hashes differ; generated creationDate differs"
+      }
+    ],
+    "report_33_still": "Only 295 and stamp; visual recheck confirms incomplete content despite final status"
+  },
+  "imaging": {
+    "count": 9,
+    "ordered_entries": [
+      {
+        "id": "DOC-0005",
+        "date": "1405/09/10",
+        "time": "19:03"
+      },
+      {
+        "id": "DOC-0035",
+        "date": "1405/08/29",
+        "time": "18:49"
+      },
+      {
+        "id": "DOC-0036",
+        "date": "1405/08/28",
+        "time": "12:37"
+      },
+      {
+        "id": "DOC-0037",
+        "date": "1405/08/28",
+        "time": "12:38"
+      },
+      {
+        "id": "DOC-0004",
+        "date": "1405/08/28",
+        "time": "20:40"
+      },
+      {
+        "id": "DOC-0038",
+        "date": "1405/08/04",
+        "time": "07:53"
+      },
+      {
+        "id": "DOC-0039",
+        "date": "1405/07/29",
+        "time": "18:52"
+      },
+      {
+        "id": "DOC-0040",
+        "date": "1405/07/27",
+        "time": "12:33"
+      },
+      {
+        "id": "DOC-0041",
+        "date": "1405/07/27",
+        "time": "20:52"
+      }
+    ],
+    "inventory_match": true,
+    "outpatient_list_empty": true,
+    "reopened_content": [
+      "DOC-0004",
+      "DOC-0005"
+    ],
+    "ultrasound_live_clarifications": {
+      "left_kidney": "121*56 mm",
+      "spleen_span": "110mm",
+      "previous_archived_transcription": {
+        "left_kidney": "12*56 mm",
+        "spleen_span": "110mr"
+      },
+      "handling": "Preserve original; append separately attributed live-portal reading"
+    }
+  },
+  "other_sections": {
+    "hospitalization": "سابقه بستری در بیمارستان وجود ندارد.",
+    "electronic_prescription": "در حال حاضر هیچ نسخه‌ای برای شما ثبت نشده است.",
+    "interpretation": "Empty portal sections do not negate actual hospitalization or paper discharge documents already archived"
+  },
+  "new_clinical_documents_imported": 0
+}
