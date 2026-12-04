@@ -1302,6 +1302,76 @@
       "bytes": 71818,
       "sha256": "218e469b9fc4afc23bfe4c1cbc083ee182b7fa87c4aac025741499f80d8e52f3",
       "review": "Full report visually transcribed. TVS, uterus 84x58x68 mm, double-layer endometrium 25 mm, histologic correlation recommended. Different report from DOC-0002 page 2."
+    },
+    {
+      "id": "DOC-0053",
+      "path": "records/prescriptions/DOC-0053-current-medicines-01-losartan-25.jpg",
+      "notes_path": "records/prescriptions/DOC-0053-current-medicines-2026-12-04.md",
+      "original_filename": "image-1796363401155.jpg",
+      "bytes": 194258,
+      "sha256": "8889bbc497594d231cbf0410b201ad9a15e64bb9a79b89bea1385fe0bb2b0d3e",
+      "source": "Seven family-uploaded photos plus explicit current-use confirmation after upload completed",
+      "imported_on": "2026-12-04",
+      "received_in_this_session_on": "2026-12-04",
+      "current_use_confirmed_on": "2026-12-04",
+      "images": 7,
+      "additional_originals": [
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-02-lorazepam-1.jpg",
+          "original_filename": "image-1796363408277.jpg",
+          "workspace_source_filename": "02-image-1796363408277.jpg",
+          "bytes": 172450,
+          "sha256": "12350d654f56d9d4cb50e5fcdcd4910c3f266138acc7817d4255f3d2340e85f3",
+          "description": "لورازپام ۱ میلی‌گرم؛ لقمان",
+          "related_medication": "MED-0016"
+        },
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-03-chlordiazepoxide-5.jpg",
+          "original_filename": "image-1796363416996.jpg",
+          "workspace_source_filename": "03-image-1796363416996.jpg",
+          "bytes": 285972,
+          "sha256": "b13856f4c694ad704911de46bfbcac2016b224dfd1c6e4925cb5669296ab0c2a",
+          "description": "پوکساکیم ۵ / Poxakim؛ کلردیازپوکساید ۵ میلی‌گرم؛ حکیم",
+          "related_medication": "MED-0015"
+        },
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-04-apixaban-5.jpg",
+          "original_filename": "image-1796363423533.jpg",
+          "workspace_source_filename": "04-image-1796363423533.jpg",
+          "bytes": 45352,
+          "sha256": "c2baf048f2846e4da30a88e17cd0d1fcd7e5c4dc20aa22084042fc1bba030529",
+          "description": "الاکوئیت / ELAQUIT؛ اپیکسابان ۵ میلی‌گرم؛ جعبهٔ ۶۰ قرص روکش‌دار",
+          "related_medication": "MED-0013"
+        },
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-05-pantoprazole-40.jpg",
+          "original_filename": "image-1796363432694.jpg",
+          "workspace_source_filename": "05-image-1796363432694.jpg",
+          "bytes": 81826,
+          "sha256": "25313d04960c07759cd9fc1f7570234af255dc2e01b443afa0728a0819d9dabb",
+          "description": "نولپازا / Nolpaza؛ پنتوپرازول ۴۰ میلی‌گرم؛ جعبهٔ ۲۸ قرص انتریک‌کوتد",
+          "related_medication": "MED-0014"
+        },
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-06-lactulose.jpg",
+          "original_filename": "image-1796363447747.jpg",
+          "workspace_source_filename": "06-image-1796363447747.jpg",
+          "bytes": 98324,
+          "sha256": "b62b8fa090cdc8e585b454193c1944738afd4f905301c12ef4435a3662fb7a36",
+          "description": "دوکالوز / DUCALOSE؛ لاکتولوز؛ ۱۰ گرم در ۱۵ میلی‌لیتر؛ بطری ۲۴۰ میلی‌لیتر",
+          "related_medication": "MED-0018"
+        },
+        {
+          "path": "records/prescriptions/DOC-0053-current-medicines-07-megestrol.jpg",
+          "original_filename": "image-1796363453016.jpg",
+          "workspace_source_filename": "07-image-1796363453016.jpg",
+          "bytes": 76730,
+          "sha256": "22d30352168bc64ab1a65e0edb3133a6715c2886db969e94ec8d24b3d2358271",
+          "description": "MEGEX-I؛ Megestrol Acetate سوسپانسیون؛ بطری ۲۴۰ میلی‌لیتر؛ غلظت قطعی خوانده نشد",
+          "related_medication": "MED-0019"
+        }
+      ],
+      "review": "Seven current medicines confirmed by family. Dose timings distinguished from discharge prescription. Losartan identity confirmed; actual dosage of losartan/lactulose/megestrol and megestrol concentration unconfirmed. No individual dose events inferred."
     }
   ]
 }
