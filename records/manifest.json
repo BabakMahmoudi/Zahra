@@ -1260,6 +1260,27 @@
       "bytes": 67116,
       "sha256": "9cc1370f74b2700bd8deba496f75c53de32cdf0f84b4c8565d41f0b05f929187",
       "review": "Full CBC visually transcribed. Historical lab; no heparin administration inferred."
+    },
+    {
+      "id": "DOC-0051",
+      "path": "finance/documents/DOC-0051-avedisian-service-receipts.jpg",
+      "notes_path": "finance/documents/DOC-0051-avedisian-service-receipts.md",
+      "original_filename": "image-1796362132723.jpg",
+      "workspace_source_filename": "01-image-1796362132723.jpg",
+      "source_library_file_id": "libfile_d2905255c380819181b679da560f5fa4",
+      "source": "Family-uploaded photograph identified as Avedisian visit records",
+      "imported_on": "2026-12-04",
+      "received_in_this_session_on": "2026-12-04",
+      "images": 1,
+      "pages_depicted": 2,
+      "document_date_original_left_receipt_upright": "1405/07/26",
+      "document_date_gregorian_left_receipt_upright": "2026-10-18",
+      "document_date_right_receipt": null,
+      "related_visit": "VISIT-0008",
+      "possible_overlap_visit": "VISIT-0001",
+      "bytes": 79930,
+      "sha256": "0561dba09caab331266f61331b36849a08218961de80ba4435ac8213cb4604eb",
+      "review": "Mixed financial/service record. Ketorolac and ondansetron named. Actual administration, settlement, second receipt exact date/amount unconfirmed. No heparin dose inferred."
     }
   ]
 }
