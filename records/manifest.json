@@ -1281,6 +1281,27 @@
       "bytes": 79930,
       "sha256": "0561dba09caab331266f61331b36849a08218961de80ba4435ac8213cb4604eb",
       "review": "Mixed financial/service record. Ketorolac and ondansetron named. Actual administration, settlement, second receipt exact date/amount unconfirmed. No heparin dose inferred."
+    },
+    {
+      "id": "DOC-0052",
+      "path": "records/medical/DOC-0052-early-transvaginal-ultrasound-report-1404-07-30.jpg",
+      "notes_path": "records/medical/DOC-0052-early-transvaginal-ultrasound-report-1404-07-30.md",
+      "original_filename": "image-1796362993999.jpg",
+      "workspace_source_filename": "01-image-1796362993999.jpg",
+      "source": "Family-uploaded photograph described as one of the earliest ultrasounds",
+      "imported_on": "2026-12-04",
+      "received_in_this_session_on": "2026-12-04",
+      "report_date_original": "1404/07/30",
+      "report_date_gregorian": "2025-10-22",
+      "examination_date": null,
+      "date_note": "Printed year 1404 preserved; not corrected to 1405. Relationship to later clinical timeline unconfirmed.",
+      "related_visit": "VISIT-0009",
+      "related_event": "EVT-0010",
+      "images": 1,
+      "pages_depicted": 1,
+      "bytes": 71818,
+      "sha256": "218e469b9fc4afc23bfe4c1cbc083ee182b7fa87c4aac025741499f80d8e52f3",
+      "review": "Full report visually transcribed. TVS, uterus 84x58x68 mm, double-layer endometrium 25 mm, histologic correlation recommended. Different report from DOC-0002 page 2."
     }
   ]
 }
