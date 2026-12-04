@@ -1239,6 +1239,27 @@
       "pages_depicted": 1,
       "status": "Prescription only; actual use unconfirmed",
       "review": "Apixaban 5mg every 12h legible; pantoprazole 40mg and lorazepam names legible. Third drug name and lorazepam strength unreadable. Quantities not converted to treatment duration. Prescriber/date not guessed."
+    },
+    {
+      "id": "DOC-0050",
+      "path": "records/medical/DOC-0050-avedisian-cbc-admission-1405-07-26.jpg",
+      "notes_path": "records/medical/DOC-0050-avedisian-cbc-admission-1405-07-26.md",
+      "original_filename": "image-1796361520845.jpg",
+      "workspace_source_filename": "01-image-1796361520845.jpg",
+      "source_library_file_id": "libfile_2bb0ac9f2f5c8191826a3236d5bb63a9",
+      "source": "Family-uploaded photograph and message, 2026-12-04",
+      "imported_on": "2026-12-04",
+      "received_in_this_session_on": "2026-12-04",
+      "admission_date_original": "1405/07/26",
+      "admission_date_gregorian": "2026-10-18",
+      "specimen_date": null,
+      "report_date": null,
+      "related_visit": "VISIT-0008",
+      "possible_overlap_visit": "VISIT-0001",
+      "pages_depicted": 1,
+      "bytes": 67116,
+      "sha256": "9cc1370f74b2700bd8deba496f75c53de32cdf0f84b4c8565d41f0b05f929187",
+      "review": "Full CBC visually transcribed. Historical lab; no heparin administration inferred."
     }
   ]
 }
