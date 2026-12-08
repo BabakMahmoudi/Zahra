@@ -1412,6 +1412,22 @@
         }
       ],
       "review": "Seven current medicines confirmed by family. Dose timings distinguished from discharge prescription. Losartan identity confirmed; actual dosage of losartan/lactulose/megestrol and megestrol concentration unconfirmed. No individual dose events inferred."
+    },
+    {
+      "id": "DOC-0054",
+      "path": "records/medical/DOC-0054-hazegh-cbc-crp-1405-09-16.pdf",
+      "notes_path": "records/medical/DOC-0054-hazegh-cbc-crp-1405-09-16.md",
+      "original_filename": "bdb1e2b3-bd93-4239-896d-5d33026aeaf6.pdf",
+      "bytes": 172977,
+      "sha256": "890fad1080816575e3385b8f984410557e1dfd2668797afc7cd5d2a5d83f1e28",
+      "source": "Family-supplied Novinmedco report link; Hazegh Pathobiology Lab",
+      "source_url": "https://answer.novinmedco.com/a/RoG9jQ3VnjJY",
+      "imported_on": "2026-12-08",
+      "received_in_this_session_on": "2026-12-08",
+      "report_date_printed": "1405/09/16",
+      "issued_on_printed": "1405/09/17",
+      "pages": 1,
+      "review": "Text extracted and visually verified; Hb 7.0 g/dL; same-day clinical review advised; treatment outcome unknown."
     }
   ],
   "verifications": [
