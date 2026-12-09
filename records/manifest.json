@@ -1428,6 +1428,19 @@
       "issued_on_printed": "1405/09/17",
       "pages": 1,
       "review": "Text extracted and visually verified; Hb 7.0 g/dL; same-day clinical review advised; treatment outcome unknown."
+    },
+    {
+      "id": "DOC-0055",
+      "path": "records/prescriptions/DOC-0055-tavakoli-axon-prescription-1405-09-17.pdf",
+      "original_filename": "785519173275144192.pdf",
+      "source_library_file_id": "libfile_2e82743d7bf081918a2a78138e14c1ed",
+      "imported_on": "2026-12-09",
+      "received_in_this_session_on": "2026-12-09",
+      "source": "User-uploaded Axon prescription PDF following SMS link",
+      "clinical_date": "1405/09/17",
+      "pages": 2,
+      "bytes": 88334,
+      "sha256": "de0759b738d274eea979ac9f70b22fa47a111f6acf4e00087d244c88e5b59129"
     }
   ],
   "verifications": [
