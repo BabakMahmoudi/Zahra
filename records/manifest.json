@@ -1441,6 +1441,22 @@
       "pages": 2,
       "bytes": 88334,
       "sha256": "de0759b738d274eea979ac9f70b22fa47a111f6acf4e00087d244c88e5b59129"
+    },
+    {
+      "id": "DOC-0056",
+      "path": "records/prescriptions/DOC-0056-tavakoli-chemotherapy-prescription-1405-09-21.pdf",
+      "notes_path": "records/prescriptions/DOC-0056-tavakoli-chemotherapy-prescription-1405-09-21.md",
+      "original_filename": "786932967742296064.pdf",
+      "source_library_file_id": "libfile_6031c319e6bc8191955f2f7f62941852",
+      "imported_on": "2026-12-12",
+      "received_in_this_session_on": "2026-12-12",
+      "source": "User-uploaded Axon prescription PDF",
+      "clinical_date": "1405/09/21",
+      "visit_time_printed": "12:32",
+      "pages": 1,
+      "bytes": 79205,
+      "sha256": "50a49da666d5e3191bcdc6d32cdcc7e8fb3d0d4ca3bf82391f69cbc921553080",
+      "review": "Text visually checked. Prescription only; actual dose, cycle assignment, administration and printed routes not inferred."
     }
   ],
   "verifications": [
