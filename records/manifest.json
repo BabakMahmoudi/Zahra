@@ -1470,6 +1470,21 @@
       "bytes": 195310,
       "sha256": "98dd8a88e06278fd317ac4a17a413e180efb030bf6fa393a9cc9a7b27be68ebb",
       "review": "Both pages visually checked against extracted text."
+    },
+    {
+      "id": "DOC-0058",
+      "path": "records/medical/DOC-0058-ed-blood-tests-1405-09-27.jpg",
+      "notes_path": "records/medical/DOC-0058-ed-blood-tests-1405-09-27.md",
+      "original_filename": "image-1797585622275.jpg",
+      "source_library_file_id": "libfile_0052682e5d4c8191a1b82eef26e2f107",
+      "source": "Family-uploaded image of blood test report",
+      "admission_date_printed": "1405/09/27",
+      "admission_time_printed": "11:06",
+      "imported_on": "2026-12-18",
+      "pages": 1,
+      "bytes": 75582,
+      "sha256": "8bc88290f8c4b41d8c635a2c5aa365960a8e9140bde2eb89f093f906a8c8d673",
+      "review": "Visible values transcribed. Header says Sasan; family reported Sina ED. No urine results on this image."
     }
   ],
   "verifications": [
