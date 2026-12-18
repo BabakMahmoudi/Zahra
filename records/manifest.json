@@ -1485,6 +1485,20 @@
       "bytes": 75582,
       "sha256": "8bc88290f8c4b41d8c635a2c5aa365960a8e9140bde2eb89f093f906a8c8d673",
       "review": "Visible values transcribed. Header says Sasan; family reported Sina ED. No urine results on this image."
+    },
+    {
+      "id": "DOC-0059",
+      "path": "records/medical/DOC-0059-urinalysis-1405-09-27.jpg",
+      "notes_path": "records/medical/DOC-0059-urinalysis-1405-09-27.md",
+      "original_filename": "image-1797587936750.jpg",
+      "source_library_file_id": "libfile_6594cfc3f0c88191826e7005f4a1a2ca",
+      "source": "Family-uploaded Sasan laboratory urinalysis image",
+      "clinical_date": "1405/09/27",
+      "imported_on": "2026-12-18",
+      "pages": 1,
+      "bytes": 82810,
+      "sha256": "5e6575d6f91383fd4c6d2390e1452607b63051eabb919aed0ca060d02e5312e7",
+      "review": "Transcribed visually. Culture and susceptibility results are not on the page."
     }
   ],
   "verifications": [
