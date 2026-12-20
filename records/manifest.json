@@ -1499,6 +1499,24 @@
       "bytes": 82810,
       "sha256": "5e6575d6f91383fd4c6d2390e1452607b63051eabb919aed0ca060d02e5312e7",
       "review": "Transcribed visually. Culture and susceptibility results are not on the page."
+    },
+    {
+      "id": "DOC-0060",
+      "path": "records/medical/DOC-0060-sasan-urine-culture-1405-09-27.pdf",
+      "notes_path": "records/medical/DOC-0060-sasan-urine-culture-1405-09-27.md",
+      "original_filename": "Answer0509012375.pdf.pdf",
+      "source_library_file_id": "libfile_c2c9570606448191a8da6a0aa075a7b0",
+      "source": "Family-uploaded Sasan laboratory urine culture PDF",
+      "admission_date_printed": "1405/09/27",
+      "admission_time_printed": "11:12",
+      "test_date_printed": "1405/09/27",
+      "test_time_printed": "11:12",
+      "received_in_this_session_on": "2026-12-21",
+      "imported_on": "2026-12-21",
+      "pages": 1,
+      "bytes": 130918,
+      "sha256": "401dcf55a47a2c98da40fd48233bc04f29e89af1efbedc6b5a545b412b22f14e",
+      "review": "Extracted results visually verified. Independent collection and release times are not printed. Ceftriaxone is not listed."
     }
   ],
   "verifications": [
