@@ -1517,6 +1517,20 @@
       "bytes": 130918,
       "sha256": "401dcf55a47a2c98da40fd48233bc04f29e89af1efbedc6b5a545b412b22f14e",
       "review": "Extracted results visually verified. Independent collection and release times are not printed. Ceftriaxone is not listed."
+    },
+    {
+      "id": "DOC-0061",
+      "path": "records/prescriptions/DOC-0061-tivoxa-blister.webp",
+      "notes_path": "records/prescriptions/DOC-0061-tivoxa-blister.md",
+      "original_filename": "image-1797803771803.jpg",
+      "source_library_file_id": "libfile_d094f61f9f348191a07f47a00a1cdde9",
+      "source": "Family-uploaded photograph of Tivoxa blister",
+      "received_in_this_session_on": "2026-12-21",
+      "imported_on": "2026-12-21",
+      "pages": 1,
+      "bytes": 106258,
+      "sha256": "49f411b4e3894d51f0b6954cd145e8346350764271d70e0a405227105a48a8b1",
+      "review": "Original mounted bytes are WebP, so the repository extension matches the format. Label visually read as Tivoxa levofloxacin 750 mg. Prescribing and administration details come from family report."
     }
   ],
   "verifications": [
